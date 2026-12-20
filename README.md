@@ -1,37 +1,22 @@
 # rust-learning
-# Engineering Unit Converter
 
-## Description
-A command-line application written in Rust that performs
-temperature and angle conversions.
+## Overview
 
-## Features
-- Celsius to Fahrenheit conversion
-- Fahrenheit to Celsius conversion
-- Degrees to radians conversion
-- Radians to degrees conversion
-- Interactive menu
-- Invalid input handling
-- Automated unit tests
+A collection of progressively challenging Rust projects designed
+to develop practical skills in systems programming, memory
+management, error handling, and software engineering.
 
-## Concepts Learned
-- Variables, data types, and mutability
-- Functions and implicit return expressions
-- Pattern matching with match
-- Loops and control flow
-- Mutable references
-- Error handling using Result
-- Code refactoring
-- Unit testing and floating-point tolerances
+## Projects
 
-## Challenges
-The most challenging concept was understanding Result<T, E>
-and the difference between returning a Result and extracting
-its successful value. Implementing pattern matching helped
-me understand recoverable error handling.
+| Project | Description |
+|---|---|
+| [01 - Engineering Unit Converter](./01-unit-converter) | A command-line application for temperature and angle conversions with input validation and unit testing. |
+| [02 - Command-Line Calculator](./02-calculator) | An interactive calculator featuring custom error handling, calculation history, modular architecture, and automated testing. |
 
-## Running the Project
-cargo run
+## Objectives
 
-## Running Tests
-cargo test
+- Develop proficiency in Rust programming.
+- Understand ownership, borrowing, and memory safety.
+- Apply robust error-handling techniques.
+- Develop maintainable, modular, and testable software.
+- Build toward embedded and systems programming applications.
